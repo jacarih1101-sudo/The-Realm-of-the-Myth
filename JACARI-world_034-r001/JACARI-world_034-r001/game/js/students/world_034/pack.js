@@ -5,6 +5,15 @@
 // manifest = identity; home = room; dialogue = guide; level = game rules.
 // STUDENT TEMPLATE: Core Patrol. Edit this design; the shared engine handles the rules.
 // Home positions use tiles; the level uses pixels. Keep IDs unique when copying this folder.
+
+// My Home Game Art
+const GAME_ART = {
+  floor: "assets/floor-wood-planks.png",
+  wall: "assets/wall-wood-workshop-brickwork.png",
+  npc: "assets/npc-forest-guide.png"
+};
+
+// main game code
 registerStudentPack({
   "schemaVersion": 1,
   "manifest": {
@@ -34,7 +43,9 @@ registerStudentPack({
         "name": "Mechanic",
         "dialogueKey": "mission",
         "tileX": 4,
-        "tileY": 2
+        "tileY": 2,
+        "width": 150,
+        "height": 150
       },
       {
         "type": "portal",
